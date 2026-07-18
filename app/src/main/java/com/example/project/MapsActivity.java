@@ -98,7 +98,12 @@ public class MapsActivity extends FragmentActivity implements OnMapReadyCallback
                             String status = hazard.optString("status", "Active").trim();
                             String type = hazard.optString("type", "");
                             
-                            if (type.equalsIgnoreCase(filterType) && !status.equalsIgnoreCase("Resolved")) {
+                            // Check for various resolved indicators (Case-insensitive "Resolved", "Fixed", or "1")
+                            boolean isResolved = status.equalsIgnoreCase("Resolved") || 
+                                               status.equalsIgnoreCase("Fixed") || 
+                                               status.equals("1");
+
+                            if (type.equalsIgnoreCase(filterType) && !isResolved) {
                                 double lat = hazard.getDouble("latitude");
                                 double lng = hazard.getDouble("longitude");
                                 String description = hazard.getString("description");
@@ -108,7 +113,7 @@ public class MapsActivity extends FragmentActivity implements OnMapReadyCallback
                                 mMap.addMarker(new MarkerOptions()
                                         .position(position)
                                         .title(type)
-                                        .snippet("By: " + reporter + " - " + description)
+                                        .snippet(description + " (By: " + reporter + ")")
                                         .icon(BitmapDescriptorFactory.defaultMarker(170.0f))); // Teal-ish hue
                             }
                         }
@@ -191,7 +196,11 @@ public class MapsActivity extends FragmentActivity implements OnMapReadyCallback
                             
                             // Only show hazards that are NOT resolved
                             String status = hazard.optString("status", "Active").trim();
-                            if (status.equalsIgnoreCase("Resolved")) {
+                            boolean isResolved = status.equalsIgnoreCase("Resolved") || 
+                                               status.equalsIgnoreCase("Fixed") || 
+                                               status.equals("1");
+                            
+                            if (isResolved) {
                                 continue;
                             }
 
@@ -205,7 +214,7 @@ public class MapsActivity extends FragmentActivity implements OnMapReadyCallback
                             mMap.addMarker(new MarkerOptions()
                                     .position(position)
                                     .title(type)
-                                    .snippet("By: " + reporter + " - " + description)
+                                    .snippet(description + " (By: " + reporter + ")")
                                     .icon(BitmapDescriptorFactory.defaultMarker(170.0f))); // Teal-ish hue
                         }
                     } catch (JSONException e) {

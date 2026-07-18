@@ -89,41 +89,72 @@
                         android:layout_marginTop="20dp"
                         android:orientation="vertical">
 
+                        <!-- Member 1 -->
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="@string/about_member_1"
                             android:textColor="@color/text_primary"
                             android:textSize="16sp"
-                            android:fontFamily="sans-serif-medium"
-                            android:paddingVertical="4dp"/>
+                            android:fontFamily="sans-serif-black" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_member_1_role"
+                            android:textColor="@color/primary"
+                            android:textSize="14sp"
+                            android:fontFamily="sans-serif"
+                            android:layout_marginBottom="12dp"/>
 
+                        <!-- Member 2 -->
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="@string/about_member_2"
                             android:textColor="@color/text_primary"
                             android:textSize="16sp"
-                            android:fontFamily="sans-serif-medium"
-                            android:paddingVertical="4dp"/>
+                            android:fontFamily="sans-serif-black" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_member_2_role"
+                            android:textColor="@color/primary"
+                            android:textSize="14sp"
+                            android:fontFamily="sans-serif"
+                            android:layout_marginBottom="12dp"/>
 
+                        <!-- Member 3 -->
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="@string/about_member_3"
                             android:textColor="@color/text_primary"
                             android:textSize="16sp"
-                            android:fontFamily="sans-serif-medium"
-                            android:paddingVertical="4dp"/>
+                            android:fontFamily="sans-serif-black" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_member_3_role"
+                            android:textColor="@color/primary"
+                            android:textSize="14sp"
+                            android:fontFamily="sans-serif"
+                            android:layout_marginBottom="12dp"/>
 
+                        <!-- Member 4 -->
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="@string/about_member_4"
                             android:textColor="@color/text_primary"
                             android:textSize="16sp"
-                            android:fontFamily="sans-serif-medium"
-                            android:paddingVertical="4dp"/>
+                            android:fontFamily="sans-serif-black" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/about_member_4_role"
+                            android:textColor="@color/primary"
+                            android:textSize="14sp"
+                            android:fontFamily="sans-serif" />
 
                     </LinearLayout>
 
@@ -143,26 +174,6 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
                         android:text="@string/about_course_value"
-                        android:textColor="@color/text_primary"
-                        android:textSize="16sp"
-                        android:fontFamily="sans-serif-medium" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="24dp"
-                        android:text="@string/about_role_label"
-                        android:textColor="@color/primary"
-                        android:textSize="14sp"
-                        android:textAllCaps="true"
-                        android:fontFamily="sans-serif-black"
-                        android:letterSpacing="0.1" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:text="@string/about_role_value"
                         android:textColor="@color/text_primary"
                         android:textSize="16sp"
                         android:fontFamily="sans-serif-medium" />
